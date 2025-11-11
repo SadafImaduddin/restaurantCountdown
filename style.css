@@ -1,0 +1,135 @@
+body{
+
+  background-image: url('https://t4.ftcdn.net/jpg/02/78/69/37/360_F_278693728_O7t0fe2oDwwucHisBR1i8UhVxE5N229G.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.block-blur{
+    backdrop-filter: blur(4px);
+    top: 0;
+    left: 0;
+    width: 100%;    
+    height: 100vh;
+}
+
+.header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+h1{
+    padding-top: 60px;
+    font-family: "Smooch Sans", sans-serif;
+    font-weight: 200;
+    font-size: 60px;
+    color: #d2dde5;
+    margin-bottom: 0;
+}
+
+p{
+    color: #c4d0d8;
+    font-family: "Smooch Sans", sans-serif;
+    font-weight: 100;
+    font-size: 20px;
+    margin: 0;
+}
+
+hr{
+    width: 60%;
+    border: 1px solid #c8d5df;
+}
+
+.container{
+    display: flex;
+    justify-content:center;
+    flex-wrap: wrap;
+    position: relative;
+}
+
+.header_item{
+    margin-bottom: 0;
+    padding-top: 30px;
+}
+
+h3,h4{
+    color: #c8d5df;
+    font-family: "Smooch Sans", sans-serif;
+    font-weight: 200;
+}
+
+.times{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+h4{
+    padding-right: 50px;
+}
+
+h3{
+    font-size: 40px;
+}
+
+.btn{
+    position: absolute;
+    margin: 40px;
+
+}
+.menubutton{
+    font-family: "Smooch Sans", sans-serif;
+    font-weight: 200;
+    font-size: 30px;
+    color: #c8d5df;
+    background-color: transparent;
+    padding: 20px;
+    margin: 30px;
+    width: 300px;
+}
+
+@media(max-width: 830px){
+    h1{
+        font-size: 40px;
+    }
+
+    h4{
+        padding-right: 40px;
+    }
+    
+    h3{
+        font-size: 30px;
+    }
+
+    .header_item{
+        font-size: 30px;
+    }
+
+    .menubutton{
+        font-size: 15px;
+        width: 150px;
+    }
+    
+}
+
+@media(max-width: 530px){
+    h1{
+        font-size: 20px;
+    }
+
+    h4{
+        padding-right: 30px;
+    }
+    
+    h3{
+        font-size: 20px;
+    } 
+    .header_item{
+        font-size: 15px;
+    }
+
+    .menubutton{
+        font-size: 10px;
+        width: 100px;
+    }
+}
